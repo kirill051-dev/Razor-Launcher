@@ -1,0 +1,20 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "Razor Launcher"
+
+[ejs.landing]
+mediaGitHubURL = "https://launcher.razorbot.net"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "https://discord.razorbot.net"
+
+[ejs.settings]
+sourceGithubLink = "https://discord.razorbot.net"
+supportLink = "https://discord.razorbot.net"
+
+[ejs.welcome]
+welcomeHeader = "BENVENUTO/A"
+welcomeDescription = ""
+welcomeDescCTA = "Copyright © 2026-2027 Razor Studios"
