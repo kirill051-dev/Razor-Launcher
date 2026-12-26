@@ -2,4 +2,4 @@
 
 <h1 align="center">Razor Launcher</h1>
 
-<em><h5 align="center">( v1.0.0 )</h5></em>
+<em><h5 align="center">( v1.0.1 )</h5></em>
