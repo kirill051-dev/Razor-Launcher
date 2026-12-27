@@ -1,7 +1,7 @@
 # Custom Language File for Launcher Customizer
 
 [ejs.app]
-title = "Razor Launcher | v1.0.2"
+title = "Razor Launcher | v1.0.3"
 
 [ejs.landing]
 mediaGitHubURL = "https://launcher.razorbot.net"
